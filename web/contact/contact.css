@@ -1,12 +1,30 @@
 .people-contact {
-  gap: 0;
+  gap: 1.6rem;
 }
 
 .block-contact {
   justify-content: space-around;
 }
 
+.note-email {
+  font-size: 1.4rem;
+}
+
 /* QUERY */
+
+@media (max-width: 1014px) {
+  .header-h1 {
+    margin-top: 0;
+  }
+
+  .h2 {
+    line-height: 1.5;
+  }
+
+  .people-contact {
+    gap: 3rem;
+  }
+}
 
 @media (max-width: 722px) {
   .header-h1 {
